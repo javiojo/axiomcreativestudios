@@ -23,16 +23,16 @@
   function build() {
     var small = W < 700;
     var area = W * H;
-    var nP = Math.round(Math.min(small ? 14 : 34, Math.max(8, area / (small ? 42000 : 48000))));
-    var nL = small ? 3 : 6;
+    var nP = small ? Math.round(Math.min(24, Math.max(20, area / 15000))) : Math.round(Math.min(70, Math.max(60, area / 18000)));
+    var nL = small ? 4 : 8;
     parts = []; links = [];
     for (var i = 0; i < nP; i++) {
       parts.push({
         x: Math.random() * W, y: Math.random() * H,
-        r: rand(1.4, small ? 3.2 : 3.8),
+        r: (function () { var t = Math.random(); return t < 0.6 ? rand(2, 3.4) : t < 0.9 ? rand(3.4, 5) : rand(5, small ? 6.5 : 7.5); })(),
         vx: rand(4, 12) * (Math.random() < 0.5 ? -1 : 1) * 0.6,
         vy: -rand(6, 16),
-        a: rand(0.24, 0.44),
+        a: rand(0.5, 0.8),
         c: colors[Math.floor(Math.random() * colors.length)],
         ph: Math.random() * Math.PI * 2, sw: rand(0.2, 0.6), amp: rand(4, 14)
       });
@@ -43,7 +43,7 @@
         r: rand(small ? 26 : 34, small ? 48 : 70),
         vx: rand(3, 8) * (Math.random() < 0.5 ? -1 : 1),
         vy: rand(2, 6) * (Math.random() < 0.5 ? -1 : 1),
-        a: rand(0.08, 0.13),
+        a: rand(0.16, 0.24),
         n: 3 + Math.floor(Math.random() * 3),
         rot: Math.random() * Math.PI * 2, vr: rand(-0.05, 0.05),
         sq: rand(0.55, 0.8)
@@ -80,7 +80,7 @@
         pts.push([L.x + Math.cos(ang) * L.r, L.y + Math.sin(ang) * L.r * L.sq]);
       }
       ctx.strokeStyle = "rgba(0,158,153," + L.a.toFixed(3) + ")";
-      ctx.lineWidth = 1;
+      ctx.lineWidth = 1.25;
       ctx.beginPath();
       for (k = 0; k < pts.length; k++) {
         nx = pts[(k + 1) % pts.length][0]; ny = pts[(k + 1) % pts.length][1];
@@ -90,7 +90,7 @@
       ctx.stroke();
       ctx.fillStyle = "rgba(0,158,153," + (L.a * 2.2).toFixed(3) + ")";
       for (k = 0; k < pts.length; k++) {
-        ctx.beginPath(); ctx.arc(pts[k][0], pts[k][1], 2.2, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(pts[k][0], pts[k][1], 2.8, 0, Math.PI * 2); ctx.fill();
       }
     }
     for (i = 0; i < parts.length; i++) {
