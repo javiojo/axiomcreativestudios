@@ -168,3 +168,80 @@ body>header,body>main,body>footer{position:relative;z-index:1}
    they render at the original #E9E9E6 while letting the animation show through */
 .services,.contact{background-color:rgba(223,223,219,.55)}
 @media print{.bg-motion{display:none}}
+
+/* AI Automation page (/ai-automation/, /es/ai-automation/) */
+.aia .page-hero h1{max-width:22ch}
+.aia-tagline{margin:1.75rem 0 0;font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.aia-agents-note{margin:.6rem 0 0;max-width:40rem;font-size:.95rem;color:var(--muted)}
+.aia-agents-note a{color:var(--teal-text);font-weight:700;text-decoration:none;border-bottom:2px solid var(--teal)}
+.aia-intro{color:var(--muted);font-size:1.05rem;max-width:44rem;margin-bottom:2rem}
+.aia-grid{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:1fr}
+.aia-card{background:#fff;border-radius:.75rem;padding:1.4rem 1.5rem;border-top:4px solid var(--teal);box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-card h3{margin:.85rem 0 .4rem;font-size:1.05rem}
+.aia-card p{margin:0;color:var(--muted);font-size:.95rem}
+.aia-card--row{display:flex;gap:1rem;align-items:flex-start}
+.aia-card--row h3{margin-top:.1rem}
+.aia-icon{flex:none;width:2.75rem;height:2.75rem;padding:.55rem;border-radius:.6rem;background:rgba(0,158,153,.1);color:var(--teal-text)}
+.aia-problems{list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:1rem;grid-template-columns:1fr}
+.aia-problems li{display:flex;gap:1rem;align-items:flex-start;background:#fff;border-radius:.75rem;padding:1.25rem 1.4rem;border-left:4px solid var(--teal);box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-problems h3{margin:.1rem 0 .3rem;font-size:1.05rem}
+.aia-problems p{margin:0;color:var(--muted);font-size:.95rem!important}
+.aia-punch{font-weight:800;font-size:clamp(1.1rem,2.6vw,1.35rem)!important;color:var(--text);margin:0}
+.aia-calc{display:grid;gap:1.5rem;background:#fff;border-radius:1rem;padding:clamp(1.25rem,4vw,2.25rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08)}
+.aia-calc-inputs{grid-template-columns:1fr;gap:.9rem}
+.aia-calc-inputs label{font-size:.88rem}
+.aia-calc-inputs{align-items:end}
+.aia-contact p:not(.eyebrow){font-size:1rem}
+.aia-calc-out{display:flex;flex-direction:column;gap:1.25rem}
+.aia-calc-out dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.aia-res{background:var(--off);border-radius:.6rem;padding:.85rem 1rem}
+.aia-res dt{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.35}
+.aia-res dd{margin:.3rem 0 0;font-size:1.25rem;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums}
+.aia-res--big{background:rgba(0,158,153,.1)}
+.aia-res--big dd{color:var(--teal-text);font-size:clamp(1.35rem,3.2vw,1.7rem)}
+.aia-calc-out .btn{align-self:flex-start}
+.aia-note{margin:1rem 0 0;font-size:.8rem!important;color:var(--muted);max-width:52rem}
+.aia-demo{display:grid;gap:1.75rem;align-items:center;background:#fff;border-radius:1rem;padding:clamp(1.5rem,5vw,2.75rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08)}
+.aia-demo h3{font-size:clamp(1.35rem,3.5vw,1.75rem);font-weight:800}
+.aia-demo p{color:var(--muted)}
+.aia-demo .tag{display:inline-block;background:rgba(0,158,153,.1);padding:.3rem .7rem;border-radius:999px}
+.aia-wave{display:flex;align-items:center;justify-content:center;gap:.4rem;height:8rem;border-radius:50%;width:8rem;margin:0 auto;background:radial-gradient(circle,rgba(0,158,153,.16),rgba(0,158,153,.04) 70%)}
+.aia-wave span{display:block;width:.35rem;height:1.2rem;border-radius:999px;background:var(--teal);animation:aia-wave 1.4s ease-in-out infinite}
+.aia-wave span:nth-child(2n){animation-delay:-.3s}.aia-wave span:nth-child(3n){animation-delay:-.6s}.aia-wave span:nth-child(4n){animation-delay:-.9s}
+.aia-wave span:nth-child(5){height:2rem}
+@keyframes aia-wave{0%,100%{transform:scaleY(.6);opacity:.6}50%{transform:scaleY(2.2);opacity:1}}
+.aia-meta{font-size:.85rem;font-weight:600;color:var(--muted)}
+.aia-meta a{color:var(--teal-text)}
+.aia-steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:none}
+.aia-steps li{background:#fff;border-radius:.75rem;padding:1.4rem 1.5rem;box-shadow:0 1px 2px rgba(28,28,30,.06);position:relative}
+.aia-step-n{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border-radius:50%;background:var(--teal);color:var(--ink);font-weight:800}
+.aia-steps h3{margin:.85rem 0 .35rem}
+.aia-steps p{margin:0;color:var(--muted);font-size:.95rem}
+.aia-why{display:grid;gap:2rem}
+.aia-why p:not(.eyebrow){font-size:1.05rem}
+.aia-why-box{background:#fff;border-radius:1rem;padding:clamp(1.5rem,4vw,2.25rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08);display:grid;gap:1.25rem}
+.aia-faq{display:grid;gap:.75rem;max-width:48rem}
+.aia-faq details{background:#fff;border-radius:.75rem;padding:0 1.25rem;box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-faq summary{cursor:pointer;font-weight:700;padding:1rem 1.75rem 1rem 0;list-style:none;position:relative}
+.aia-faq summary::-webkit-details-marker{display:none}
+.aia-faq summary::after{content:"+";position:absolute;right:0;top:.85rem;font-size:1.3rem;font-weight:700;color:var(--teal-text)}
+.aia-faq details[open] summary::after{content:"\2212"}
+.aia-faq details p{margin:0 0 1.1rem;color:var(--muted)}
+.aia-form-h{margin:0}
+.aia-form-p{margin:0;color:var(--muted);font-size:.9rem}
+.aia-check{display:flex!important;align-items:center;gap:.6rem;font-weight:600}
+.aia-check input{width:1.15rem;height:1.15rem;accent-color:var(--teal);padding:0}
+@media (min-width:40rem){
+  .aia-grid--4,.aia-grid--3,.aia-problems,.aia-steps{grid-template-columns:repeat(2,1fr)}
+  .aia-calc-inputs{grid-template-columns:1fr 1fr}
+}
+@media (min-width:62rem){
+  .aia-grid--4,.aia-steps{grid-template-columns:repeat(4,1fr)}
+  .aia-grid--3{grid-template-columns:repeat(3,1fr)}
+  .aia-calc{grid-template-columns:1.05fr 1fr;gap:2.5rem}
+  .aia-demo{grid-template-columns:12rem 1fr;gap:2.5rem}
+  .aia-why{grid-template-columns:1.1fr 1fr;gap:3.5rem;align-items:center}
+}
+@media (prefers-reduced-motion:reduce){.aia-wave span{animation:none}}
+.feature .aia-home-links{margin:0}
+@media (min-width:48rem){.feature .aia-home-links{grid-column:1/-1}}
