@@ -265,3 +265,19 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 .aia-calc input,.aia-calc select{min-width:0}
 .aia-calc-out,.aia-calc-out dl>*{min-width:0}
 .aia-res dd{overflow-wrap:anywhere}
+
+/* AI Automation page illustrations */
+.aia-figure{margin:0}
+.aia-figure img{display:block;width:100%;height:auto;border-radius:1rem}
+.aia-figure--wide{margin:0 0 2rem;max-width:60rem}
+.aia-figure--agent{margin:2.5rem auto 0;max-width:40rem}
+.aia-figure--results{margin:2.5rem auto 0;max-width:36rem}
+.aia-why-figure{margin-bottom:2.5rem}
+.aia-why-figure .aia-figure--wide{margin-bottom:0}
+.aia-hero-grid{display:grid;gap:2rem;align-items:center}
+.aia-hero-copy{min-width:0}
+.aia-hero-visual{max-width:34rem;width:100%;justify-self:center}
+@media (min-width:62rem){
+  .aia-hero-grid{grid-template-columns:1.05fr 1fr;gap:3rem}
+  .aia-hero-visual{max-width:none}
+}
