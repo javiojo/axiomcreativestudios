@@ -44,20 +44,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/seo/"/>
   </url>
   <url>
-    <loc>https://axiomcreativestudios.com/ai-agents/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/ai-agents/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/ai-agents/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/ai-agents/"/>
-  </url>
-  <url>
-    <loc>https://axiomcreativestudios.com/es/ai-agents/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/ai-agents/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/ai-agents/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/ai-agents/"/>
-  </url>
-  <url>
     <loc>https://axiomcreativestudios.com/branding/</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/branding/"/>
@@ -84,5 +70,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/ai-automation/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/ai-automation/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/ai-automation/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/ai-automation/"/>
   </url>
 </urlset>
