@@ -245,3 +245,23 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){.aia-wave span{animation:none}}
 .feature .aia-home-links{margin:0}
 @media (min-width:48rem){.feature .aia-home-links{grid-column:1/-1}}
+
+/* AI Agents section (merged from the former /ai-agents/ page) */
+.aia-agents{display:grid;gap:2rem}
+.aia-agents h3{font-size:1.25rem;margin-bottom:.9rem}
+.aia-agents p:not(.ai-logos-label){font-size:1.05rem}
+.aia-agents-box{background:#fff;border-radius:1rem;padding:clamp(1.5rem,4vw,2.25rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08)}
+.aia-agents-logos{margin-top:1.75rem}
+@media (min-width:62rem){.aia-agents{grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:start}}
+
+/* Keep the AI logos row scrollable on phones without widening the AI Automation page */
+.aia-agents>*,.aia-agents-logos{min-width:0;max-width:100%}
+/* Phone menu: slightly tighter spacing so the menu (with Home/Inicio) stays on two rows */
+@media (max-width:30rem){
+  .nav{gap:.5rem .6rem;font-size:.78rem;padding-inline:.6rem}
+  .nav a.nav-es{padding:.35rem .6rem}
+}
+.aia-calc>*{min-width:0}
+.aia-calc input,.aia-calc select{min-width:0}
+.aia-calc-out,.aia-calc-out dl>*{min-width:0}
+.aia-res dd{overflow-wrap:anywhere}
