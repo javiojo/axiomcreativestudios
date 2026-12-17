@@ -547,14 +547,16 @@ body.aia:not(.aia-sub) #demo .aia-demo,body.aia:not(.aia-sub) #how .aia-steps{ma
   body.aia:not(.aia-sub) .aia-voice .aia-modes .aia-vactions{margin-top:auto!important;padding-top:.6rem}
 }
 
-/* AI Agents section: Who it's for left, What's included right, larger line spacing, CTA at bottom */
-#ai-agents .aia-agents>div:not(.aia-agents-box) p{line-height:1.9}
-#ai-agents .feature-list li{line-height:1.75}
-.aia-agents-cta{margin:2rem 0 0;text-align:center}
+/* AI Agents section: Who it's for left, What's included right, generous line spacing, CTA under What's included */
+#ai-agents .aia-agents>div:not(.aia-agents-box) p{line-height:1.95}
+#ai-agents .feature-list{gap:1.15rem}
+#ai-agents .feature-list li{line-height:1.9}
+#ai-agents .aia-agents-logos{margin-top:2.25rem}
+.aia-agents-cta{margin:1.75rem 0 0}
 @media (min-width:62rem){
   body.aia:not(.aia-sub) #ai-agents .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
   body.aia:not(.aia-sub) #ai-agents .aia-agents>div:not(.aia-agents-box){grid-column:1;grid-row:4}
   body.aia:not(.aia-sub) #ai-agents .aia-figure--agent{grid-column:1;grid-row:5;margin:1.5rem 0 0}
   body.aia:not(.aia-sub) #ai-agents .aia-agents-box{grid-column:2;grid-row:4 / span 2}
-  body.aia:not(.aia-sub) #ai-agents .aia-agents-cta{grid-column:1/-1;margin-top:2.25rem}
+  body.aia:not(.aia-sub) #ai-agents .aia-agents-cta{grid-column:2;grid-row:6;margin-top:1.75rem;text-align:left}
 }
