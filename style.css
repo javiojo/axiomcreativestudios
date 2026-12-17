@@ -414,3 +414,24 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 .hero--bleed{grid-template-columns:minmax(0,1fr)}
 .aia-int{align-items:start}
 .page-section h2+.aia-grid,.page-section h2+.aia-usecase{margin-top:1.5rem}
+
+/* ROI calculator readability & expanded layout */
+#calculator .wrap{width:min(100% - 2.5rem,80rem)}
+.aia-calc{gap:2rem}
+.aia-calc-inputs label{font-size:.96rem}
+.aia-calc-group{font-size:.82rem;margin:.5rem 0 -.15rem}
+.aia-calc-out{gap:1.5rem}
+.aia-calc-out dl{gap:.9rem}
+.aia-res{padding:1.05rem 1.2rem}
+.aia-res dt{font-size:.8rem}
+.aia-res dd{margin:.35rem 0 0;font-size:1.45rem}
+.aia-res--big dd{font-size:clamp(1.55rem,3vw,1.95rem)}
+.aia-bars{gap:.85rem;padding:1.15rem 1.25rem;background:var(--off);border-radius:.75rem}
+.aia-bars-title{font-size:.92rem;color:var(--text);letter-spacing:.06em}
+.aia-bar{grid-template-columns:minmax(0,11.5rem) 1fr;gap:.9rem;font-size:.95rem;color:var(--text)}
+.aia-bar-track{height:2.25rem;background:#fff;border:1px solid var(--soft);border-radius:.5rem}
+.aia-bar-fill{border-radius:.45rem}
+.aia-bar-track b{right:.65rem;font-size:.95rem;font-weight:800;color:var(--text);background:rgba(255,255,255,.9);padding:.1rem .45rem;border-radius:.3rem}
+@media (min-width:56rem){.aia-calc{grid-template-columns:1fr}}
+@media (min-width:66rem){.aia-calc{grid-template-columns:1fr 1.25fr;gap:2.5rem}}
+@media (max-width:34rem){.aia-bar{grid-template-columns:1fr;gap:.35rem}}
