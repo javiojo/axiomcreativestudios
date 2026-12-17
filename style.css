@@ -565,3 +565,20 @@ body.aia:not(.aia-sub) #demo .aia-demo,body.aia:not(.aia-sub) #how .aia-steps{ma
 @media (min-width:62rem){.yt-grid{grid-template-columns:repeat(3,1fr)}}
 .yt-body .yt-btn{display:inline-flex;align-items:center;gap:.55rem}
 .yt-btn .yt-icon{flex:none;width:1.4rem;height:1rem;background:#fff;border-radius:.25rem;padding:1px;box-sizing:content-box}
+
+/* Text width: full-width headers and single-column sections use the whole container instead of wrapping early.
+   Split layouts, where text sits beside an image, a visual or a second column, keep their limits below. */
+h1,h2{max-width:none}
+.lead,.narrow>*,.yt-intro,.aia-intro,body.aia .aia-intro{max-width:none}
+.page-hero h1,.aia .page-hero h1,.aia-sub .page-hero h1{max-width:none}
+/* Home hero: copy sits beside the full-bleed visual on desktop */
+.hero-inner--bleed h1,.hero-copy .h1-long{max-width:22ch}
+@media (min-width:62rem){.hero-inner--bleed h1{max-width:18ch}}
+.hero-inner--bleed .lead{max-width:40rem}
+/* Home feature box and contact: two columns */
+.feature h2,.feature h3{max-width:24ch}
+.contact-grid h2{max-width:24ch}
+/* AI Automation hero: copy beside the hero visual; philosophy: copy beside artwork */
+.aia-hero-copy h1{max-width:22ch}
+.aia-hero-copy .lead,.aia-hero-copy .aia-agents-note{max-width:40rem}
+.aia-philo h2{max-width:20ch}
