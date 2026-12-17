@@ -435,3 +435,54 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 @media (min-width:56rem){.aia-calc{grid-template-columns:1fr}}
 @media (min-width:66rem){.aia-calc{grid-template-columns:1fr 1.25fr;gap:2.5rem}}
 @media (max-width:34rem){.aia-bar{grid-template-columns:1fr;gap:.35rem}}
+
+/* Phase 3: AI service, industry and resource pages */
+.aia-crumbs{font-size:.85rem;margin:0 0 1rem;color:var(--muted)}
+.aia-crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem .4rem;margin:0;padding:0}
+.aia-crumbs li{min-width:0;overflow-wrap:anywhere}
+.aia-crumbs li+li::before{content:"\203A";margin-right:.4rem;color:var(--gray)}
+.aia-crumbs a{color:var(--teal-text);text-decoration:none;font-weight:600}
+.aia-crumbs a:hover{text-decoration:underline}
+.aia-sub .page-hero h1{max-width:28ch}
+.aia-card h3 a{color:inherit;border-bottom:0!important;text-decoration:none}
+.aia-card h3 a:hover{color:var(--teal-text)}
+.page-section .aia-card a.aia-more{display:inline-block;margin-top:.7rem;font-weight:700;font-size:.9rem;border-bottom:2px solid transparent;text-decoration:none}
+.page-section .aia-card a.aia-more:hover{border-bottom-color:var(--teal)}
+.aia-card--row .aia-more{margin-top:.55rem}
+.aia-n{flex:none;display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:.9rem}
+.aia-usecase-h{font-size:clamp(1.2rem,3vw,1.5rem);margin:0 0 1.25rem}
+.aia-cols{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+.aia-side h3{font-size:1rem;margin:0 0 .6rem}
+.aia-side h3+ul+h3,.aia-side ul+h3{margin-top:1.5rem}
+.aia-linklist{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;grid-template-columns:minmax(0,1fr)}
+.aia-linklist li{background:#fff;border-radius:.6rem;padding:.7rem 1rem;border-left:4px solid var(--teal);box-shadow:0 1px 2px rgba(28,28,30,.06);min-width:0;overflow-wrap:anywhere}
+.page-section .aia-linklist a{border-bottom:0;font-weight:700}
+.page-section .aia-linklist a:hover{text-decoration:underline}
+.aia-subh--sp{margin-top:2.25rem!important}
+.aia-intro--sp{margin-top:2rem}
+.aia-more-row{margin:1.25rem 0 0}
+.aia-res-band{margin-top:2.5rem;padding-top:2rem;border-top:1px solid #D2D2CE}
+.aia-res-band h3{font-size:1.15rem;margin:.25rem 0 1rem}
+.aia-kpis{grid-template-columns:minmax(0,1fr)}
+.aia-callout{background:#fff;border-left:6px solid var(--teal);border-radius:.75rem;padding:1.1rem 1.25rem;margin:1.5rem 0;box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-callout p{margin:0 0 .85rem}
+.aia-callout p:last-child{margin:0}
+.aia-article h2{font-size:clamp(1.25rem,3.4vw,1.6rem);margin:2.25rem 0 .75rem}
+.aia-article h2:first-of-type{margin-top:.5rem}
+.aia-article p,.aia-article li{font-size:1.02rem}
+.aia-article .feature-list li{font-weight:500}
+.aia-article .steps li{padding-left:.25rem}
+.aia-art-meta{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
+.aia-cta-band .aia-intro{margin-bottom:1rem}
+.footer .footer-links{margin-bottom:.55rem;display:flex;flex-wrap:wrap;gap:.25rem .5rem}
+@media (min-width:40rem){
+  .aia-linklist--grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aia-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aia-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:62rem){
+  .aia-cols{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:3rem}
+  .aia-linklist--grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .aia-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
