@@ -281,3 +281,136 @@ body>header,body>main,body>footer{position:relative;z-index:1}
   .aia-hero-grid{grid-template-columns:1.05fr 1fr;gap:3rem}
   .aia-hero-visual{max-width:none}
 }
+
+/* ---- AI Automation Phase 2: philosophy, finder, readiness, ROI, use cases, integrations, trust ---- */
+.aia-tools-note{margin:.5rem 0 0;font-size:.95rem;color:var(--muted)}
+.aia-tools-note a{color:var(--teal-text);font-weight:700;text-decoration:none;border-bottom:2px solid var(--teal)}
+.aia-philo{display:grid;gap:2rem;align-items:center}
+.aia-philo h2{max-width:20ch}
+.aia-philo p:not(.eyebrow){font-size:1.05rem}
+.aia-philo-art{background:#fff;border-radius:1rem;padding:clamp(1rem,4vw,2rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08)}
+.aia-philo-art svg{display:block;width:100%;height:auto}
+.aia-philo-art .aia-together{margin:.75rem 0 0;text-align:center;font-weight:800;color:var(--text);font-size:1rem}
+.aia-slogan{display:inline-block;margin:.5rem 0 0;font-weight:800;font-size:clamp(1rem,2.4vw,1.2rem);color:var(--teal-text);border-top:3px solid var(--teal);padding-top:.6rem}
+.aia-ba{display:grid;gap:.6rem;max-width:56rem}
+.aia-ba-head,.aia-ba-row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1.75rem;position:relative}
+.aia-ba-head span{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 1rem}
+.aia-ba-head span:last-child{color:var(--teal-text)}
+.aia-ba-row span{border-radius:.6rem;padding:.8rem 1rem;font-weight:600;font-size:.95rem;min-width:0}
+.aia-ba-old{background:#fff;color:var(--muted);box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-ba-new{background:rgba(0,158,153,.1);color:var(--text);border-left:4px solid var(--teal)}
+.aia-ba-row::after{content:"\2192";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-weight:800;color:var(--teal-text);font-size:1rem}
+.aia-tool{background:#fff;border-radius:1rem;padding:clamp(1.25rem,4vw,2.25rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08);display:grid;gap:1.75rem}
+.aia-tool>*{min-width:0}
+.aia-tool fieldset{border:0;margin:0;padding:0;min-width:0}
+.aia-tool legend{font-weight:700;padding:0;margin-bottom:.75rem}
+.aia-chips{display:grid;gap:.6rem;grid-template-columns:1fr}
+.aia-chip{display:flex;gap:.7rem;align-items:flex-start;background:var(--off);border-radius:.6rem;padding:.75rem .9rem;font-weight:600;font-size:.95rem;cursor:pointer;border:2px solid transparent}
+.aia-chip:has(input:checked){border-color:var(--teal);background:rgba(0,158,153,.1)}
+.aia-chip input{width:1.15rem;height:1.15rem;margin:.1rem 0 0;accent-color:var(--teal);flex:none}
+.aia-finder-empty{color:var(--muted);margin:0}
+.aia-recs{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.75rem;counter-reset:rec}
+.aia-recs li{background:var(--off);border-radius:.6rem;padding:.9rem 1rem .9rem 3.1rem;position:relative;counter-increment:rec}
+.aia-recs li::before{content:counter(rec);position:absolute;left:.9rem;top:.9rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--teal);color:var(--ink);font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.aia-recs h4,.aia-tool h4{margin:0 0 .25rem;font-size:1rem}
+.aia-recs p{margin:0;color:var(--muted);font-size:.92rem}
+.aia-recs .aia-recs-why{margin-top:.35rem;font-size:.8rem;color:var(--teal-text);font-weight:600}
+.aia-q{display:grid;gap:.9rem}
+.aia-q fieldset{background:var(--off);border-radius:.6rem;padding:.85rem 1rem}
+.aia-q legend{float:left;width:100%;margin-bottom:.6rem;font-size:.95rem}
+.aia-q .aia-opts{clear:both;display:flex;flex-wrap:wrap;gap:.5rem}
+.aia-q .aia-opts label{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border-radius:999px;padding:.4rem .85rem;font-weight:600;font-size:.88rem;cursor:pointer;border:2px solid transparent}
+.aia-q .aia-opts label:has(input:checked){border-color:var(--teal);background:rgba(0,158,153,.1)}
+.aia-q .aia-opts input{accent-color:var(--teal);margin:0}
+.aia-progress{display:flex;align-items:center;gap:.75rem;font-size:.85rem;font-weight:700;color:var(--muted)}
+.aia-progress-track{flex:1;height:.5rem;border-radius:999px;background:var(--soft);overflow:hidden}
+.aia-progress-track span{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.aia-score{display:flex;gap:1rem;align-items:center;margin-bottom:.75rem}
+.aia-score .tag{margin:0!important}
+.aia-score-n{display:flex;align-items:baseline;justify-content:center;width:6rem;height:6rem;border-radius:50%;background:rgba(0,158,153,.12);color:var(--teal-text);font-weight:800;font-size:2rem;line-height:6rem;flex:none}
+.aia-score-n small{font-size:.8rem;color:var(--muted)}
+.aia-tool-side{display:flex;flex-direction:column;gap:1rem}
+.aia-tool-side .btn{align-self:flex-start}
+.aia-calc-group{grid-column:1/-1;margin:.35rem 0 -.25rem;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-text)}
+.aia-calc-group small{text-transform:none;letter-spacing:0;font-weight:600}
+.aia-res.is-neg dd{color:#B3261E}
+.aia-bars{display:grid;gap:.55rem;margin:0}
+.aia-bars-title{margin:0;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.aia-bar{display:grid;grid-template-columns:minmax(0,9.5rem) 1fr;gap:.6rem;align-items:center;font-size:.8rem;font-weight:600;color:var(--muted)}
+.aia-bar-track{position:relative;height:1.5rem;border-radius:.35rem;background:var(--off);overflow:hidden}
+.aia-bar-fill{display:block;height:100%;width:0;background:var(--teal);border-radius:.35rem;transition:width .35s}
+.aia-bar-fill--inv{background:#5C5C5C}
+.aia-bar-fill.is-neg{background:#B3261E}
+.aia-bar-track b{position:absolute;right:.45rem;top:50%;transform:translateY(-50%);font-size:.75rem;color:var(--text);font-variant-numeric:tabular-nums}
+.aia-calc-actions{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center}
+.aia-print-btn{background:none;border:0;border-bottom:2px solid var(--teal);padding:0 0 .15rem;font:inherit;font-weight:600;color:var(--text);cursor:pointer}
+.aia-print-btn:hover{color:var(--teal-text)}
+.aia-usecase{background:#fff;border-radius:1rem;padding:clamp(1.25rem,4vw,2.25rem);border-left:6px solid var(--teal);box-shadow:0 2px 12px rgba(51,51,51,.08);margin-bottom:2rem}
+.aia-usecase>h3{font-size:clamp(1.2rem,3vw,1.5rem);margin-bottom:1.25rem}
+.aia-flow{list-style:none;margin:0 0 1.25rem;padding:0;display:grid;gap:.75rem;grid-template-columns:1fr;counter-reset:flow}
+.aia-flow li{display:flex;gap:.85rem;align-items:flex-start;background:var(--off);border-radius:.6rem;padding:.85rem 1rem;min-width:0}
+.aia-flow h4{margin:.15rem 0 .2rem;font-size:.98rem}
+.aia-flow p{margin:0;color:var(--muted);font-size:.88rem}
+.aia-flow .aia-icon{width:2.4rem;height:2.4rem;padding:.45rem}
+.aia-benefit{margin:0;font-size:.95rem!important}
+.aia-ideas{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;grid-template-columns:1fr}
+.aia-ideas li{display:flex;flex-direction:column;gap:.15rem;background:#fff;border-radius:.6rem;padding:.8rem 1rem;border-left:4px solid var(--teal);box-shadow:0 1px 2px rgba(28,28,30,.06)}
+.aia-ideas span{font-weight:700;font-size:.95rem}
+.aia-ideas strong{font-weight:600;font-size:.85rem;color:var(--teal-text)}
+.aia-subh{font-size:1.15rem;margin:0 0 1rem}
+.aia-demo-art{display:block;width:100%;max-width:15rem;height:auto;margin:0 auto}
+.aia-demo-art .wv{transform-box:fill-box;transform-origin:center;animation:aia-wave 1.4s ease-in-out infinite}
+.aia-demo-art .wv:nth-child(2n){animation-delay:-.3s}.aia-demo-art .wv:nth-child(3n){animation-delay:-.6s}.aia-demo-art .wv:nth-child(4n){animation-delay:-.9s}
+.aia-modes{list-style:none;margin:1.25rem 0;padding:0;display:grid;gap:.6rem}
+.aia-modes li{display:flex;gap:.8rem;align-items:flex-start;background:var(--off);border-radius:.6rem;padding:.75rem .9rem}
+.aia-modes h4{margin:.1rem 0 .15rem;font-size:.98rem}
+.aia-modes p{margin:0;font-size:.88rem}
+.aia-modes .aia-icon{width:2.4rem;height:2.4rem;padding:.45rem}
+.aia-soon{display:inline-block;margin-left:.4rem;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-text);background:rgba(0,158,153,.1);border-radius:999px;padding:.15rem .5rem;vertical-align:middle}
+.aia-int{display:grid;gap:1.25rem}
+.aia-int-box{background:#fff;border-radius:1rem;padding:clamp(1.25rem,4vw,2rem);box-shadow:0 1px 2px rgba(28,28,30,.06);border-top:4px solid var(--teal);min-width:0}
+.aia-int-box h3{font-size:1.1rem}
+.aia-int-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.aia-int-list li{display:grid;gap:.35rem}
+.aia-int-list b{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.aia-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.aia-tags span{background:var(--off);border-radius:999px;padding:.25rem .7rem;font-size:.85rem;font-weight:600}
+#aia-report{display:none}
+@media print{
+  body.aia-printing>*:not(#aia-report){display:none!important}
+  body.aia-printing #aia-report{display:block;color:#000;font-size:11pt}
+  #aia-report h1{font-size:18pt;margin:.5rem 0}
+  #aia-report h2{font-size:13pt;margin:1rem 0 .4rem;color:#007A76}
+  #aia-report table{border-collapse:collapse;width:100%}
+  #aia-report th,#aia-report td{border-bottom:1px solid #ddd;padding:.25rem .4rem;text-align:left;font-size:10pt}
+  #aia-report td{text-align:right;font-weight:700}
+  #aia-report .aia-report-note{font-size:9pt;color:#444;margin-top:1rem}
+}
+@media (min-width:48rem){
+  .aia-chips{grid-template-columns:1fr 1fr}
+  .aia-flow{grid-template-columns:repeat(2,1fr)}
+  .aia-ideas{grid-template-columns:repeat(2,1fr)}
+  .aia-int{grid-template-columns:1fr 1.4fr}
+}
+@media (min-width:62rem){
+  .aia-philo{grid-template-columns:1.15fr 1fr;gap:3.5rem}
+  .aia-tool{grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:start}
+  .aia-flow{grid-template-columns:repeat(4,1fr)}
+  .aia-flow li{flex-direction:column}
+}
+@media (max-width:30rem){
+  .aia-ba-head,.aia-ba-row{gap:.5rem 1.25rem}
+  .aia-ba-row span{padding:.7rem .75rem;font-size:.88rem}
+  .aia-bar{grid-template-columns:minmax(0,7rem) 1fr}
+}
+@media (prefers-reduced-motion:reduce){.aia-demo-art .wv{animation:none}}
+/* Home hero (Phase 2) */
+.hero-copy .h1-long{font-size:clamp(1.75rem,4.6vw,2.7rem);max-width:22ch}
+.hero-eyebrow{margin:0 0 .6rem}
+.hero-chips{list-style:none;margin:-.75rem 0 1.5rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-chips li{background:rgba(0,158,153,.1);color:var(--teal-text);font-weight:700;font-size:.85rem;border-radius:999px;padding:.35rem .85rem}
+
+/* Phase 2 layout fixes */
+.hero--bleed{grid-template-columns:minmax(0,1fr)}
+.aia-int{align-items:start}
+.page-section h2+.aia-grid,.page-section h2+.aia-usecase{margin-top:1.5rem}
