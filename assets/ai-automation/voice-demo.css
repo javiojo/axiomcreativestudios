@@ -1,0 +1,16 @@
+/* Axiom live voice demos */
+.aia-voice .aia-modes{gap:1rem}
+.aia-vmode{border:2px solid transparent;border-radius:.75rem;padding:.75rem;transition:border-color .15s,background .15s}
+.aia-vmode.is-active{border-color:var(--teal);background:rgba(0,158,153,.06)}
+.aia-vactions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.1rem;margin:.6rem 0 0!important}
+.aia-vactions .btn{padding:.6rem 1.1rem;font-size:.95rem}
+.aia-vactions .btn-link{font-size:.9rem}
+.aia-vbtn[aria-pressed="true"]{box-shadow:0 0 0 3px rgba(0,158,153,.3)}
+.aia-vlive{display:inline-flex;align-items:center;gap:.4rem}
+.aia-vlive::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#1aa35b;box-shadow:0 0 0 0 rgba(26,163,91,.5);animation:aia-vpulse 1.8s infinite}
+@keyframes aia-vpulse{0%{box-shadow:0 0 0 0 rgba(26,163,91,.5)}70%{box-shadow:0 0 0 .5rem rgba(26,163,91,0)}100%{box-shadow:0 0 0 0 rgba(26,163,91,0)}}
+.aia-vstatus{min-height:1.5em;margin:.75rem 0 0!important;color:var(--teal-text)!important;font-weight:600;font-size:.95rem}
+.aia-vstop{background:none;border:0;font:inherit;font-weight:600;color:var(--muted);text-decoration:underline;cursor:pointer;padding:.2rem 0}
+.aia-vnote{font-size:.85rem!important;margin-top:.5rem!important}
+.aia-voice .aia-vmode h4,.aia-voice .aia-vmode p{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){.aia-vlive::before{animation:none}}
