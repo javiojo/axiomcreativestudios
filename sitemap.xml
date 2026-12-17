@@ -351,4 +351,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/recursos-ai/ai-agents-vs-chatbots/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/ai-resources/ai-agents-vs-chatbots/"/>
   </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/portfolio/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/portafolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/portafolio/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/portafolio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/portfolio/"/>
+  </url>
 </urlset>
