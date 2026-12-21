@@ -32,6 +32,7 @@ p{margin:0 0 1rem}
 .hero-logo{width:min(100%,26rem);margin-bottom:clamp(2rem,6vw,3.5rem)}
 .lead{font-size:clamp(1rem,2.6vw,1.2rem);max-width:40rem;color:var(--muted);margin:1.25rem 0 2rem}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 1.75rem;margin:0}
+.home-more{margin-top:1.75rem}
 
 .btn{display:inline-block;font:inherit;font-weight:700;font-size:1rem;text-decoration:none;border:0;border-radius:.5rem;padding:.95rem 1.9rem;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .btn-primary{background:var(--teal);color:var(--ink)}
@@ -89,7 +90,7 @@ textarea{resize:vertical;min-height:7rem}
 @media (min-width:62rem){
   .grid{grid-template-columns:repeat(3,1fr)}
   .contact-grid{grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
-  .nav{padding-inline:max(1.25rem,calc((100vw - 68rem)/2))}
+  .nav{padding-inline:max(1.25rem,calc((100vw - 68rem)/2));gap:.65rem .9rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 
