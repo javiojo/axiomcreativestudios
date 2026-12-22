@@ -41,14 +41,33 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero page-hero" id="top">
-  <nav class="nav" aria-label="Main">
+    <nav class="nav" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menu
+    </button>
+    <div class="nav-menu" id="nav-menu">
     <a href="/">Home</a>
-    <a href="/ai-automation/">AI Automation</a>
-    <a href="/industries/">Industries</a>
-    <a href="/ai-resources/" aria-current="page">AI Resources</a>
-    <a href="/web-design/">Web Design</a>
-    <a href="/seo/">SEO</a>
-    <a href="/branding/">Branding</a>
+    <div class="nav-drop is-current">
+      <a class="nav-drop-link" href="/ai-automation/">AI Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="AI Automation menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/ai-automation/">Overview</a></li>
+        <li><a href="/industries/">Industries</a></li>
+        <li><a href="/ai-resources/" aria-current="page">AI Resources</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/#services">Services</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Services menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/web-design/">Web Design</a></li>
+        <li><a href="/seo/">SEO</a></li>
+        <li><a href="/branding/">Branding</a></li>
+        <li><a href="/#printing">Printing</a></li>
+        <li><a href="/#signs">Signs</a></li>
+      </ul>
+    </div>
     <a href="/portfolio/">Portfolio</a>
     <a href="/#about">About</a>
     <a href="/#contact">Contact</a>
@@ -58,6 +77,7 @@
       <a href="/es/recursos-ai/como-estimar-el-roi-de-ai/" lang="es" hreflang="es">ES</a>
     </div>
     <a class="nav-es" href="/es/recursos-ai/como-estimar-el-roi-de-ai/" lang="es">Hablamos Espa&ntilde;ol</a>
+    </div>
   </nav>
   <div class="wrap hero-inner page-hero-inner">
     <a href="/"><img class="hero-logo page-logo" src="/assets/logo.webp" width="1200" height="341" alt="Axiom Creative Studios"></a>
@@ -106,6 +126,7 @@
     <p class="service-area">We Serve Central Florida: Orlando, Winter Park, Titusville, Chuluota, Bithlo, Sanford, Maitland, Altamonte Springs, Geneva and Oviedo.</p>
   </div>
 </footer>
+<script src="/assets/nav.js" defer></script>
 <script src="/assets/bg-motion.js" defer></script>
 </body>
 </html>

@@ -40,14 +40,33 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 
 <header class="hero page-hero" id="top">
-  <nav class="nav" aria-label="Principal">
+    <nav class="nav" aria-label="Principal">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menú
+    </button>
+    <div class="nav-menu" id="nav-menu">
     <a href="/es/">Inicio</a>
-    <a href="/es/ai-automation/">AI Automation</a>
-    <a href="/es/industrias/">Industrias</a>
-    <a href="/es/recursos-ai/">Recursos AI</a>
-    <a href="/es/diseno-web/">Web Design</a>
-    <a href="/es/seo/">SEO</a>
-    <a href="/es/branding/">Branding</a>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/es/ai-automation/">AI Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="Menú de AI Automation"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/es/ai-automation/">Resumen</a></li>
+        <li><a href="/es/industrias/">Industrias</a></li>
+        <li><a href="/es/recursos-ai/">Recursos AI</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/es/#services">Servicios</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Menú de Servicios"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/es/diseno-web/">Web Design</a></li>
+        <li><a href="/es/seo/">SEO</a></li>
+        <li><a href="/es/branding/">Branding</a></li>
+        <li><a href="/es/#impresion">Impresión</a></li>
+        <li><a href="/es/#rotulacion">Rotulación</a></li>
+      </ul>
+    </div>
     <a href="/es/portafolio/" aria-current="page">Portafolio</a>
     <a href="/es/#about">Nosotros</a>
     <a href="/es/#contact">Contacto</a>
@@ -57,6 +76,7 @@
       <a href="/es/portafolio/" lang="es" hreflang="es" aria-current="page">ES</a>
     </div>
     <a class="nav-es" href="/portfolio/" lang="en">English</a>
+    </div>
   </nav>
   <div class="wrap hero-inner page-hero-inner">
     <a href="/es/"><img class="hero-logo page-logo" src="/assets/logo.webp" width="1200" height="341" alt="Axiom Creative Studios"></a>
@@ -112,6 +132,7 @@
     <p class="service-area">Servimos Florida Central: Orlando, Winter Park, Titusville, Chuluota, Bithlo, Sanford, Maitland, Altamonte Springs, Geneva y Oviedo.</p>
   </div>
 </footer>
+<script src="/assets/nav.js" defer></script>
 <script src="/assets/bg-motion.js" defer></script>
 </body>
 </html>
