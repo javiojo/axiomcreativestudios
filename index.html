@@ -40,14 +40,33 @@
 <a class="skip" href="#services">Skip to content</a>
 
 <header class="hero hero--bleed" id="top">
-  <nav class="nav" aria-label="Main">
-    <a href="/">Home</a>
-    <a href="/ai-automation/">AI Automation</a>
-    <a href="/industries/">Industries</a>
-    <a href="/ai-resources/">AI Resources</a>
-    <a href="/web-design/">Web Design</a>
-    <a href="/seo/">SEO</a>
-    <a href="/branding/">Branding</a>
+    <nav class="nav" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menu
+    </button>
+    <div class="nav-menu" id="nav-menu">
+    <a href="/" aria-current="page">Home</a>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/ai-automation/">AI Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="AI Automation menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/ai-automation/">Overview</a></li>
+        <li><a href="/industries/">Industries</a></li>
+        <li><a href="/ai-resources/">AI Resources</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/#services">Services</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Services menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/web-design/">Web Design</a></li>
+        <li><a href="/seo/">SEO</a></li>
+        <li><a href="/branding/">Branding</a></li>
+        <li><a href="/#printing">Printing</a></li>
+        <li><a href="/#signs">Signs</a></li>
+      </ul>
+    </div>
     <a href="/portfolio/">Portfolio</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -57,6 +76,7 @@
       <a href="/es/" lang="es" hreflang="es">ES</a>
     </div>
     <a class="nav-es" href="/es/" lang="es">Hablamos Espa&ntilde;ol</a>
+    </div>
   </nav>
   <div class="hero-visual hero-visual--bleed" aria-hidden="true">
     <picture>
@@ -127,9 +147,10 @@
       <li class="card"><span class="num" aria-hidden="true">10</span><h3>Marketing Consulting</h3><p>Clear strategy and an honest outside view to help you decide what to do next and why.</p></li>
       <li class="card"><span class="num" aria-hidden="true">11</span><h3><a href="/branding/">Branding &amp; Logo Design</a></h3><p>Logos and brand identities that make your business unmistakable.</p></li>
       <li class="card"><span class="num" aria-hidden="true">12</span><h3>Social Media</h3><p>Consistent, on-brand content that builds an audience and keeps you top of mind.</p></li>
-      <li class="card"><span class="num" aria-hidden="true">13</span><h3>Printing &amp; Signs</h3><p>Business cards, flyers, banners and signage that carry your brand offline.</p></li>
-      <li class="card"><span class="num" aria-hidden="true">14</span><h3>Embroidery</h3><p>Custom embroidered shirts, caps and uniforms with your logo.</p></li>
-      <li class="card"><span class="num" aria-hidden="true">15</span><h3>Google Workspace Business Email</h3><p>Professional email at your own domain, set up and ready to use from day one.</p></li>
+      <li class="card" id="printing"><span class="num" aria-hidden="true">13</span><h3>Printing</h3><p>Business cards, flyers, banners and other printed materials that carry your brand offline.</p></li>
+      <li class="card" id="signs"><span class="num" aria-hidden="true">14</span><h3>Signs</h3><p>Storefront, vehicle and event signage that keeps your brand visible in the community.</p></li>
+      <li class="card"><span class="num" aria-hidden="true">15</span><h3>Embroidery</h3><p>Custom embroidered shirts, caps and uniforms with your logo.</p></li>
+      <li class="card"><span class="num" aria-hidden="true">16</span><h3>Google Workspace Business Email</h3><p>Professional email at your own domain, set up and ready to use from day one.</p></li>
     </ul>
   </div>
 </section>
@@ -309,6 +330,7 @@
   });
 })();
 </script>
+<script src="/assets/nav.js" defer></script>
 <script src="/assets/bg-motion.js" defer></script>
 </body>
 </html>

@@ -40,14 +40,33 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero page-hero" id="top">
-  <nav class="nav" aria-label="Main">
+    <nav class="nav" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menu
+    </button>
+    <div class="nav-menu" id="nav-menu">
     <a href="/">Home</a>
-    <a href="/ai-automation/">AI Automation</a>
-    <a href="/industries/">Industries</a>
-    <a href="/ai-resources/">AI Resources</a>
-    <a href="/web-design/">Web Design</a>
-    <a href="/seo/">SEO</a>
-    <a href="/branding/">Branding</a>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/ai-automation/">AI Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="AI Automation menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/ai-automation/">Overview</a></li>
+        <li><a href="/industries/">Industries</a></li>
+        <li><a href="/ai-resources/">AI Resources</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/#services">Services</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Services menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/web-design/">Web Design</a></li>
+        <li><a href="/seo/">SEO</a></li>
+        <li><a href="/branding/">Branding</a></li>
+        <li><a href="/#printing">Printing</a></li>
+        <li><a href="/#signs">Signs</a></li>
+      </ul>
+    </div>
     <a href="/portfolio/" aria-current="page">Portfolio</a>
     <a href="/#about">About</a>
     <a href="/#contact">Contact</a>
@@ -57,12 +76,13 @@
       <a href="/es/portafolio/" lang="es" hreflang="es">ES</a>
     </div>
     <a class="nav-es" href="/es/portafolio/" lang="es">Hablamos Espa&ntilde;ol</a>
+    </div>
   </nav>
   <div class="wrap hero-inner page-hero-inner">
     <a href="/"><img class="hero-logo page-logo" src="/assets/logo.webp" width="1200" height="341" alt="Axiom Creative Studios"></a>
     <p class="eyebrow">Portfolio</p>
     <h1>Our Portfolio</h1>
-    <p class="lead">A look at the creative work we produce, starting with the YouTube channels we create for focus, worship and kids. Axiom Creative Studios is a bilingual agency serving Orlando and Central Florida.</p>
+    <p class="lead">A look at the creative work we produce, including logos and the YouTube channels we create for focus, worship and kids. Axiom Creative Studios is a bilingual agency serving Orlando and Central Florida.</p>
   </div>
 </header>
 
@@ -100,6 +120,19 @@
   </li>
 </ul>
 </div></section>
+<section class="about page-section" id="logos" aria-labelledby="logos-h"><div class="wrap">
+<h2 id="logos-h">Logos</h2>
+<p class="logo-intro">Logo and brand marks created for client businesses.</p>
+<ul class="logo-grid">
+  <li class="logo-card">
+    <picture>
+      <source type="image/webp" srcset="/assets/portfolio/altamar-export.webp">
+      <img src="/assets/portfolio/altamar-export.png" width="1052" height="660" alt="Altamar Export logo" loading="lazy" decoding="async">
+    </picture>
+    <p class="logo-name">Altamar Export</p>
+  </li>
+</ul>
+</div></section>
 <section class="contact page-section" id="contact"><div class="wrap narrow"><h2>Have a project in mind?</h2>
 <p>Tell us what you are working on and we will get back to you. Or call 321-446-2526.</p>
 <p class="hero-cta"><a class="btn btn-primary" href="/#contact">Contact us</a></p></div></section>
@@ -112,6 +145,7 @@
     <p class="service-area">We Serve Central Florida: Orlando, Winter Park, Titusville, Chuluota, Bithlo, Sanford, Maitland, Altamonte Springs, Geneva and Oviedo.</p>
   </div>
 </footer>
+<script src="/assets/nav.js" defer></script>
 <script src="/assets/bg-motion.js" defer></script>
 </body>
 </html>

@@ -40,14 +40,33 @@
 <a class="skip" href="#main">Saltar al contenido</a>
 
 <header class="hero page-hero" id="top">
-  <nav class="nav" aria-label="Principal">
+    <nav class="nav" aria-label="Principal">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menú
+    </button>
+    <div class="nav-menu" id="nav-menu">
     <a href="/es/">Inicio</a>
-    <a href="/es/ai-automation/">AI Automation</a>
-    <a href="/es/industrias/">Industrias</a>
-    <a href="/es/recursos-ai/">Recursos AI</a>
-    <a href="/es/diseno-web/">Web Design</a>
-    <a href="/es/seo/">SEO</a>
-    <a href="/es/branding/">Branding</a>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/es/ai-automation/">AI Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="Menú de AI Automation"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/es/ai-automation/">Resumen</a></li>
+        <li><a href="/es/industrias/">Industrias</a></li>
+        <li><a href="/es/recursos-ai/">Recursos AI</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/es/#services">Servicios</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Menú de Servicios"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/es/diseno-web/">Web Design</a></li>
+        <li><a href="/es/seo/">SEO</a></li>
+        <li><a href="/es/branding/">Branding</a></li>
+        <li><a href="/es/#impresion">Impresión</a></li>
+        <li><a href="/es/#rotulacion">Rotulación</a></li>
+      </ul>
+    </div>
     <a href="/es/portafolio/" aria-current="page">Portafolio</a>
     <a href="/es/#about">Nosotros</a>
     <a href="/es/#contact">Contacto</a>
@@ -57,12 +76,13 @@
       <a href="/es/portafolio/" lang="es" hreflang="es" aria-current="page">ES</a>
     </div>
     <a class="nav-es" href="/portfolio/" lang="en">English</a>
+    </div>
   </nav>
   <div class="wrap hero-inner page-hero-inner">
     <a href="/es/"><img class="hero-logo page-logo" src="/assets/logo.webp" width="1200" height="341" alt="Axiom Creative Studios"></a>
     <p class="eyebrow">Portafolio</p>
     <h1>Nuestro Portafolio</h1>
-    <p class="lead">Una muestra del trabajo creativo que producimos, comenzando con los canales de YouTube que creamos para la concentración, la adoración y los niños. Axiom Creative Studios es una agencia bilingüe que atiende Orlando y Florida Central.</p>
+    <p class="lead">Una muestra del trabajo creativo que producimos, incluyendo logos y los canales de YouTube que creamos para la concentración, la adoración y los niños. Axiom Creative Studios es una agencia bilingüe que atiende Orlando y Florida Central.</p>
   </div>
 </header>
 
@@ -100,6 +120,19 @@
   </li>
 </ul>
 </div></section>
+<section class="about page-section" id="logos" aria-labelledby="logos-h"><div class="wrap">
+<h2 id="logos-h">Logos</h2>
+<p class="logo-intro">Logos e identidades de marca creados para negocios clientes.</p>
+<ul class="logo-grid">
+  <li class="logo-card">
+    <picture>
+      <source type="image/webp" srcset="/assets/portfolio/altamar-export.webp">
+      <img src="/assets/portfolio/altamar-export.png" width="1052" height="660" alt="Logo de Altamar Export" loading="lazy" decoding="async">
+    </picture>
+    <p class="logo-name">Altamar Export</p>
+  </li>
+</ul>
+</div></section>
 <section class="contact page-section" id="contact"><div class="wrap narrow"><h2>¿Tiene un proyecto en mente?</h2>
 <p>Cuéntenos en qué está trabajando y nos pondremos en contacto. O llame al 321-446-2526.</p>
 <p class="hero-cta"><a class="btn btn-primary" href="/es/#contact">Contáctenos</a></p></div></section>
@@ -112,6 +145,7 @@
     <p class="service-area">Servimos Florida Central: Orlando, Winter Park, Titusville, Chuluota, Bithlo, Sanford, Maitland, Altamonte Springs, Geneva y Oviedo.</p>
   </div>
 </footer>
+<script src="/assets/nav.js" defer></script>
 <script src="/assets/bg-motion.js" defer></script>
 </body>
 </html>
