@@ -606,10 +606,20 @@ body.aia:not(.aia-sub) #demo .aia-demo,body.aia:not(.aia-sub) #how .aia-steps{ma
 .yt-body .yt-btn{display:inline-flex;align-items:center;gap:.55rem}
 .yt-btn .yt-icon{flex:none;width:1.4rem;height:1rem;background:#fff;border-radius:.25rem;padding:1px;box-sizing:content-box}
 
+/* Portfolio: Logos */
+.logo-intro{max-width:44rem;color:var(--muted)}
+.logo-grid{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:1fr}
+.logo-grid:has(> :only-child){justify-content:center;grid-template-columns:minmax(0,22rem)}
+.logo-card{background:#fff;border-radius:.75rem;border-top:4px solid var(--teal);box-shadow:0 1px 2px rgba(28,28,30,.06);padding:1.5rem 1.25rem 1.25rem;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.logo-card picture,.logo-card img{display:block;width:min(100%,18rem);height:auto}
+.logo-name{margin:.9rem 0 0;font-weight:700;color:var(--text);text-align:center}
+@media (min-width:40rem){.logo-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:62rem){.logo-grid{grid-template-columns:repeat(3,1fr)}}
+
 /* Text width: full-width headers and single-column sections use the whole container instead of wrapping early.
    Split layouts, where text sits beside an image, a visual or a second column, keep their limits below. */
 h1,h2{max-width:none}
-.lead,.narrow>*,.yt-intro,.aia-intro,body.aia .aia-intro{max-width:none}
+.lead,.narrow>*,.yt-intro,.logo-intro,.aia-intro,body.aia .aia-intro{max-width:none}
 .page-hero h1,.aia .page-hero h1,.aia-sub .page-hero h1{max-width:none}
 /* Home hero: copy sits beside the full-bleed visual on desktop */
 .hero-inner--bleed h1,.hero-copy .h1-long{max-width:22ch}
