@@ -209,12 +209,11 @@ body>header,body>main,body>footer{position:relative;z-index:1}
 .services,.contact{background-color:rgba(223,223,219,.55)}
 @media print{.bg-motion{display:none}}
 
-/* Site-wide ElevenLabs AI Agent launcher. Extra footer space keeps the
-   bottom-right control from covering footer links on small screens. */
-.footer{padding-bottom:calc(1.5rem + 5.75rem + env(safe-area-inset-bottom,0px))}
+/* Site-wide ElevenLabs AI Agent launcher. Footer keeps its original compact
+   padding. On small screens the service-area line wraps clear of the launcher. */
 html.axiom-voice-demo-active elevenlabs-convai[data-axiom-site]{display:none!important}
 @media (max-width:47.99rem){
-  .footer{padding-bottom:calc(1.5rem + 4.75rem + env(safe-area-inset-bottom,0px))}
+  .footer .service-area{padding-right:3.75rem}
 }
 @media print{elevenlabs-convai{display:none!important}}
 
