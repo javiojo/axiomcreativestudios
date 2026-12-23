@@ -254,15 +254,211 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/water-treatment/"/>
   </url>
   <url>
+    <loc>https://axiomcreativestudios.com/industries/electrical/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/electrical/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/electricistas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/electrical/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/electricistas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/electrical/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/electricistas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/electrical/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/welding/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/welding/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/soldadura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/welding/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/soldadura/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/welding/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/soldadura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/welding/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/landscaping/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/jardineria-y-paisajismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/landscaping/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/jardineria-y-paisajismo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/jardineria-y-paisajismo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/landscaping/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/roofing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/techos-y-roofing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/roofing/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/techos-y-roofing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/techos-y-roofing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/roofing/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/garage-doors/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/garage-doors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/puertas-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/garage-doors/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/puertas-de-garaje/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/garage-doors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/puertas-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/garage-doors/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/pool-service/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/pool-service/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/servicio-de-piscinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/pool-service/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/servicio-de-piscinas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/pool-service/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/servicio-de-piscinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/pool-service/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/pest-control/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/pest-control/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/control-de-plagas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/pest-control/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/control-de-plagas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/pest-control/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/control-de-plagas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/pest-control/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/painting/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/painting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/pintura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/painting/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/pintura/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/painting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/pintura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/painting/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/remodeling/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/remodeling/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/remodelacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/remodeling/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/remodelacion/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/remodeling/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/remodelacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/remodeling/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/appliance-repair/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/appliance-repair/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/reparacion-de-enseres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/appliance-repair/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/reparacion-de-enseres/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/appliance-repair/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/reparacion-de-enseres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/appliance-repair/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/locksmith/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/locksmith/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/cerrajeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/locksmith/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/cerrajeria/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/locksmith/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/cerrajeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/locksmith/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/handyman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/handyman/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/handyman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/handyman/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/alarm-security/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/alarm-security/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/alarmas-y-seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/alarm-security/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/alarmas-y-seguridad/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/alarm-security/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/alarmas-y-seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/alarm-security/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/industries/septic-irrigation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/septic-irrigation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/pozos-septicos-e-irrigacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/septic-irrigation/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/industrias/pozos-septicos-e-irrigacion/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/septic-irrigation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/pozos-septicos-e-irrigacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/septic-irrigation/"/>
+  </url>
+  <url>
     <loc>https://axiomcreativestudios.com/industries/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/"/>
   </url>
   <url>
     <loc>https://axiomcreativestudios.com/es/industrias/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/industries/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/industrias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/industries/"/>
