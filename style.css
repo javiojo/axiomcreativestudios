@@ -620,6 +620,7 @@ body.aia:not(.aia-sub) #demo .aia-demo,body.aia:not(.aia-sub) #how .aia-steps{ma
 @media (min-width:62rem){.yt-grid{grid-template-columns:repeat(3,1fr)}}
 .yt-body .yt-btn{display:inline-flex;align-items:center;gap:.55rem}
 .yt-btn .yt-icon{flex:none;width:1.4rem;height:1rem;background:#fff;border-radius:.25rem;padding:1px;box-sizing:content-box}
+.yt-btn .web-icon{flex:none;width:1.15rem;height:1.15rem}
 
 /* Portfolio: Logos */
 .logo-intro{max-width:44rem;color:var(--muted)}
