@@ -2,6 +2,15 @@
 (function () {
   "use strict";
 
+  /* Site-wide AI Agent widget: every content page already loads this file. */
+  if (!document.querySelector("script[data-axiom-agent-widget]")) {
+    var agentScript = document.createElement("script");
+    agentScript.src = "/assets/agent-widget.js";
+    agentScript.defer = true;
+    agentScript.setAttribute("data-axiom-agent-widget", "1");
+    (document.head || document.documentElement).appendChild(agentScript);
+  }
+
   var nav = document.querySelector(".nav");
   if (!nav) return;
   nav.classList.add("nav-js");
