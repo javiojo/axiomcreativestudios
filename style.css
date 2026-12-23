@@ -507,6 +507,13 @@ html.axiom-voice-demo-active elevenlabs-convai[data-axiom-site]{display:none!imp
 .page-section .aia-linklist a{border-bottom:0;font-weight:700}
 .page-section .aia-linklist a:hover{text-decoration:underline}
 .aia-subh--sp{margin-top:2.25rem!important}
+.aia-jump{margin:1.25rem 0 1.75rem}
+.aia-jump li{padding:0}
+.aia-jump a{display:block;padding:.7rem 1rem}
+.aia-jump+h2,.aia-jump~h2{scroll-margin-top:1.25rem}
+#industries h2{max-width:none}
+#industries h2[id]:not(#jump-h){margin-top:2.5rem}
+#industries h2#home-services{margin-top:0}
 .aia-intro--sp{margin-top:2rem}
 .aia-more-row{margin:1.25rem 0 0}
 .aia-res-band{margin-top:2.5rem;padding-top:2rem;border-top:1px solid #D2D2CE}
