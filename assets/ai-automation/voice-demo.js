@@ -29,51 +29,24 @@
     document.body.appendChild(s);
   }
   function say(t){if(status)status.textContent=t||'';}
-  var BANNER_STYLE_ID='axiom-hide-powered-by';
-  var BANNER_CSS='a[href*="elevenlabs.io/agents"],p:has(a[href*="elevenlabs.io/agents"]){display:none!important;visibility:hidden!important;height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;pointer-events:none!important}';
-  function bannerText(node){return ((node&&node.textContent)||'').replace(/\s+/g,' ').trim();}
-  function isPoweredByBanner(node){
-    if(!node||node.nodeType!==1)return false;
-    var tag=node.tagName;
-    if(tag!=='P'&&tag!=='A'&&tag!=='SPAN')return false;
-    var text=bannerText(node);
-    if(!text||text.length>64)return false;
-    return /powered by eleven/i.test(text);
-  }
-  function hidePoweredByBanner(el){
-    if(!el||!el.shadowRoot)return;
-    var root=el.shadowRoot;
-    if(!root.getElementById(BANNER_STYLE_ID)){
-      var style=document.createElement('style');
-      style.id=BANNER_STYLE_ID;
-      style.textContent=BANNER_CSS;
-      root.appendChild(style);
+  var BRAND_SRC='/assets/widget-brand.js';
+  function loadBrand(then){
+    if(window.AxiomWidgetBrand){if(then)then();return;}
+    var existing=document.querySelector('script[src="'+BRAND_SRC+'"]');
+    if(existing){
+      if(window.AxiomWidgetBrand){if(then)then();return;}
+      existing.addEventListener('load',function(){if(then)then();});
+      return;
     }
-    var nodes=root.querySelectorAll('p, a, span');
-    for(var i=0;i<nodes.length;i++){
-      if(!isPoweredByBanner(nodes[i])&&!(nodes[i].tagName==='A'&&/elevenlabs\.io/i.test(nodes[i].getAttribute('href')||'')))continue;
-      nodes[i].style.setProperty('display','none','important');
-      nodes[i].setAttribute('aria-hidden','true');
-    }
+    var s=document.createElement('script');
+    s.src=BRAND_SRC;s.async=false;
+    s.onload=function(){if(then)then();};
+    (document.head||document.documentElement).appendChild(s);
   }
   function watchPoweredByBanner(el){
-    if(!el||el.getAttribute('data-axiom-banner-watch')==='1'){hidePoweredByBanner(el);return;}
-    el.setAttribute('data-axiom-banner-watch','1');
-    function attach(){
-      if(!el.shadowRoot)return false;
-      hidePoweredByBanner(el);
-      if(window.MutationObserver){
-        var obs=new MutationObserver(function(){hidePoweredByBanner(el);});
-        obs.observe(el.shadowRoot,{childList:true,subtree:true,characterData:true});
-      }
-      return true;
-    }
-    if(attach())return;
-    var tries=0;
-    var timer=window.setInterval(function(){
-      tries+=1;
-      if(attach()||tries>50)window.clearInterval(timer);
-    },120);
+    loadBrand(function(){
+      if(window.AxiomWidgetBrand)window.AxiomWidgetBrand.watch(el);
+    });
   }
   function clear(){
     var old=document.querySelectorAll('elevenlabs-convai[data-axiom-demo]');
