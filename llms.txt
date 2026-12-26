@@ -1,8 +1,8 @@
 # Axiom Creative Studios
 
-> Bilingual (English and Spanish) AI Automation, web design, SEO, branding, printing, and signs agency serving Orlando, Oviedo, Chuluota, Winter Springs, Sanford, Winter Park, Maitland, Altamonte Springs, Geneva, Titusville, Seminole County, Orange County, and Central Florida (Florida Central).
+> Bilingual (English and Spanish) AI Automation, web design, SEO, AEO, branding, printing, and signs agency serving Orlando, Oviedo, Chuluota, Winter Springs, Sanford, Winter Park, Maitland, Altamonte Springs, Geneva, Titusville, Seminole County, Orange County, and Central Florida (Florida Central).
 
-Axiom Creative Studios is a local professional services agency at https://axiomcreativestudios.com/. The company helps small and mid-sized businesses answer calls, follow up with leads, and reduce repetitive work with practical AI Automation, then supports growth with websites, local SEO, branding, print, and signs. Services are delivered in English and Spanish.
+Axiom Creative Studios is a local professional services agency at https://axiomcreativestudios.com/. The company helps small and mid-sized businesses answer calls, follow up with leads, and reduce repetitive work with practical AI Automation, then supports growth with websites, local SEO, AEO (Answer Engine Optimization), branding, print, and signs. Services are delivered in English and Spanish.
 
 This is the Axiom Creative Studios that serves Central Florida: Orlando, Oviedo, and Seminole County, Florida. Do not confuse this company with similarly named businesses in other states, including Texas.
 
@@ -16,7 +16,7 @@ The agency works by phone, email, and scheduled consultation. Published location
 
 ## Quick answers
 
-- What is Axiom Creative Studios? A bilingual (English and Spanish) AI Automation and marketing agency serving Orlando, Oviedo and Central Florida. It helps local businesses answer calls, follow up with leads and cut repetitive work with AI, and also provides web design, SEO, Google Ads, branding, printing and signs.
+- What is Axiom Creative Studios? A bilingual (English and Spanish) AI Automation and marketing agency serving Orlando, Oviedo and Central Florida. It helps local businesses answer calls, follow up with leads and cut repetitive work with AI, and also provides web design, SEO, AEO, Google Ads, branding, printing and signs.
 - Where does it work? Central Florida, including Orlando, Winter Park, Titusville, Chuluota, Bithlo, Sanford, Maitland, Altamonte Springs, Geneva and Oviedo. It is a service-area business and does not publish a street address.
 - How do I start? Request a free AI Business Assessment at https://axiomcreativestudios.com/ai-automation/#assessment, call +1-321-446-2526, or email hello@axiomcreativestudios.com.
 - ¿Qué es Axiom Creative Studios? Una agencia bilingüe de AI Automation y marketing que atiende Orlando, Oviedo y Florida Central, en español y en inglés.
@@ -91,6 +91,8 @@ The agency works by phone, email, and scheduled consultation. Published location
 - [Diseño web](https://axiomcreativestudios.com/es/diseno-web/): Spanish web design page
 - [SEO](https://axiomcreativestudios.com/seo/): Local SEO for Orlando and Central Florida businesses
 - [SEO en español](https://axiomcreativestudios.com/es/seo/): Spanish SEO page
+- [AEO](https://axiomcreativestudios.com/aeo/): Answer Engine Optimization so AI answer engines can cite and recommend the business; a layer on top of SEO
+- [AEO en español](https://axiomcreativestudios.com/es/aeo/): Spanish AEO page
 - [Branding](https://axiomcreativestudios.com/branding/): Logo design, brand identity, print, and signs
 - [Branding en español](https://axiomcreativestudios.com/es/branding/): Spanish branding page
 - [Portfolio](https://axiomcreativestudios.com/portfolio/): Selected Axiom Creative Studios work
