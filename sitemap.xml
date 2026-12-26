@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://axiomcreativestudios.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/"/>
   </url>
   <url>
     <loc>https://axiomcreativestudios.com/es/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/"/>
@@ -31,17 +31,31 @@
   </url>
   <url>
     <loc>https://axiomcreativestudios.com/seo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/seo/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/seo/"/>
   </url>
   <url>
     <loc>https://axiomcreativestudios.com/es/seo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/seo/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/seo/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/aeo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/aeo/"/>
+  </url>
+  <url>
+    <loc>https://axiomcreativestudios.com/es/aeo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://axiomcreativestudios.com/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://axiomcreativestudios.com/es/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://axiomcreativestudios.com/aeo/"/>
   </url>
   <url>
     <loc>https://axiomcreativestudios.com/branding/</loc>
